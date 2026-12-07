@@ -4,11 +4,11 @@
 
 A logistics decision-support prototype that estimates delay-risk and shipping-cost proxies, searches for a lower-scoring operating profile, and matches it to recorded waypoints.
 
-[Workflow](#architecture-and-workflow) · [Run locally](#installation) · [Historical results](#historical-results)
+[Recommended quickstart](#prepare-data-without-training) · [Historical workflow](#architecture-and-workflow) · [Historical results](#historical-results)
 
 ## Reproducible proxy experiment
 
-Use the new `logistics_experiment` package for the revised methodology. The original script and notebook remain available as historical entry points. The saved values below came from those historical experiments.
+**Start here:** use the `logistics_experiment` CLI for data preparation and lightweight tests. Neural training remains unverified. The original script and notebook remain available as historical entry points. The saved values below came from those historical experiments.
 
 | Method | Historical experiments | Revised experiment |
 |---|---|---|
@@ -112,6 +112,8 @@ flowchart TD
 | [`.gitignore`](.gitignore) | Excludes local data, credentials, and generated artifacts. |
 
 ## Installation
+
+The instructions in this section are for the historical notebook and script. For the recommended workflow, start with [preparation and lightweight tests](#prepare-data-without-training).
 
 From the repository root in PowerShell, create a virtual environment and install the [listed dependencies](requirements.txt).
 
