@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "population_size": 6,
+  "generations": 2,
+  "neighbors": 3,
+  "mlp_max_iter": 5,
+  "lstm_epochs": 1,
+  "cnn_epochs": 1,
+  "hybrid_epochs": 1,
+  "batch_size": 16,
+  "early_stopping_patience": 2,
+  "lr_patience": 1
+}
