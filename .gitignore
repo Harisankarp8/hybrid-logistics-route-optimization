@@ -1,0 +1,37 @@
+# Local environments and notebook state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Credentials and private input
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+data/
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+
+# Model artifacts, archives and Office temporary files
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.zip
+*.7z
+*.tar.gz
+~$*
+
+# Generated experiment dashboards
+final_*dashboard.png
